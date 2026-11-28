@@ -59,7 +59,7 @@ SLUG = "Awesome-Craft-GitHub"
 TAGLINE = "A curated list of open-source tools for GitHub and GitHub Copilot, including the gh CLI and extensions, GitHub Actions, Octokit SDKs, the GitHub MCP server, Copilot SDK and CLI, prompt collections, Copilot alternatives, Probot apps, self-hosted runners and GitHub Pages tooling."
 SVG = "craft-github.svg"
 SVG_ALT = "Pixel-art workshop with branch pipes, a three-stage actions pipeline and a pages board on a workbench, labelled CRAFT GITHUB"
-LEAD = "Open-source tools can now cover a large part of a GitHub workflow: the official gh CLI and its extensions, GitHub Actions and runners, Octokit and other client libraries, the official GitHub MCP server, GitHub Copilot's CLI and SDK, community instruction collections, Copilot alternatives, Probot apps, and GitHub Pages and profile tooling. This list is about GitHub and GitHub Copilot, not Microsoft 365 Copilot; Microsoft 365 Copilot tools are listed in Awesome Craft Copilot. Every GitHub entry below was checked on 2026-11-16. Check each project's licence before you use it. Some official Copilot clients are source-available under GitHub's terms or a custom licence rather than an OSI licence, and those cases are flagged in the entry text."
+LEAD = "Open-source tools can now cover a large part of a GitHub workflow: the official gh CLI and its extensions, GitHub Actions and runners, Octokit and other client libraries, the official GitHub MCP server, GitHub Copilot's CLI and SDK, community instruction collections, Copilot alternatives, Probot apps, and GitHub Pages and profile tooling. This list is about GitHub and GitHub Copilot, not Microsoft 365 Copilot; Microsoft 365 Copilot tools are listed in Awesome Craft Copilot. GitHub Spark, the hosted Copilot natural-language micro-app builder, is not open source and was deprecated on 31 August 2026; this list includes the remaining public template and CLI rather than the product itself. Every GitHub entry below was checked on 2026-11-16, and the Spark CLI and Spark Template entries were checked on 2026-11-28. Check each project's licence before you use it. Some official Copilot clients are source-available under GitHub's terms or a custom licence rather than an OSI licence, and those cases are flagged in the entry text."
 LICENCE_NOTE = "Read each project licence before you use it with GitHub or GitHub Copilot. Some official Copilot clients use GitHub's terms or a custom CLI licence rather than an OSI licence. Mixed-licence repositories, including those with a separate licence under an ee/ directory, are also flagged in the entry text."
 
 C = [
@@ -260,6 +260,16 @@ C = [
                 "copilot-extensions/preview-sdk.js",
                 "JavaScript SDK for building a GitHub Copilot Extension as an agent, handling request verification, response formatting and API interactions. The README describes the API as alpha software under semantic versioning. This snapshot last saw a push on 2025-02-27.",
             ),
+            (
+                "Spark CLI",
+                "github/gh-runtime-cli",
+                "GitHub CLI extension that allows you to deploy to the GitHub runtime. GitHub Spark, the hosted product this extension deployed to, was deprecated on 31 August 2026. This snapshot last saw a push on 2026-04-08.",
+            ),
+            (
+                "Spark Template",
+                "github/spark-template",
+                "Starter template for Spark development, described as a blank canvas with a minimal setup for building and testing Spark applications. The README says GitHub Spark was deprecated on 31 August 2026. The repository is archived. This snapshot last saw a push on 2026-09-17.",
+            ),
         ],
     ),
     (
@@ -386,7 +396,7 @@ INTRO = {
     "CLI and extensions": "The official gh CLI, a Go module for writing extensions, selected community extensions, official agentic workflows, the archived gh-copilot extension, and hub, the earlier Git wrapper that the official CLI largely replaced.\n",
     "GitHub Actions": "Official Actions toolkit and runner components, widely used official actions, CodeQL, a local runner, and a workflow linter.\n",
     "Client libraries": "Official Octokit SDKs, the OpenAPI description of GitHub's REST API, and widely used community clients in Go, Python and Java.\n",
-    "GitHub Copilot and MCP": "Official GitHub Copilot CLI, SDK and editor plugins, the official GitHub MCP server, the Awesome Copilot collection of instructions and agents, and an older SDK for Copilot Extensions. Some official clients use a custom licence or GitHub's terms rather than an OSI licence. Microsoft 365 Copilot tools are listed in Awesome Craft Copilot.\n",
+    "GitHub Copilot and MCP": "Official GitHub Copilot CLI, SDK and editor plugins, the official GitHub MCP server, the Awesome Copilot collection of instructions and agents, an older SDK for Copilot Extensions, and the remaining public pieces of GitHub Spark. GitHub Spark was a closed hosted product for building micro-apps from natural language; it stopped accepting new users and apps on 4 August 2026 and was retired on 31 August 2026. The Spark SDK is published on npm as @github/spark under the MIT licence, but the package metadata does not link a public source repository, so it is not listed as a separate entry. Some official clients use a custom licence or GitHub's terms rather than an OSI licence. Microsoft 365 Copilot tools are listed in Awesome Craft Copilot.\n",
     "Copilot alternatives": "Open-source coding agents and assistants that can be used instead of GitHub Copilot. Several of these projects are unmaintained or archived and are flagged in the entry text.\n",
     "Probot and automation": "The Probot framework for GitHub Apps, plus popular tools that automate releases, versioning and pull-request workflows.\n",
     "Pages, profiles and self-hosted runners": "The official GitHub Pages gem, Actions that publish a site, a Kubernetes controller for self-hosted runners, and tools that generate profile README cards or a 3D contribution model. GitHub Readme Stats is no longer maintained; GitHub Stats Extended is the successor named in its README.\n",
@@ -542,6 +552,7 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Primary languages are {fact("FACT")} values from the shields.io GitHub linguist language badge on {AS}. Repositories with no detectable language are omitted from the language count.
 - Combined stars ({estimate(k(tot))}) and combined forks ({estimate(k(forks))}) are {estimate("ESTIMATE")}s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted ({len(starred)} of {len(tools)} entries for stars, {len(forked)} of {len(tools)} for forks).
 - Pushed in the last 30 days ({estimate(f"{active}/{len(dated)}")}) is an {estimate("ESTIMATE")}: the number of listed entries whose FACT last-push date is on or after {ACTIVE_SINCE}. The denominator is the number of entries for which a date was counted.
+- The Spark CLI and Spark Template entries were checked on 2026-11-28, using the same method as the 2026-11-16 snapshot.
 - Language and category counts, and the licence badges, are {estimate("ESTIMATE")}s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 """
 )

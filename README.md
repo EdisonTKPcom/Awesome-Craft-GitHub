@@ -6,7 +6,7 @@
 
 <img src="assets/craft-github.svg" alt="Pixel-art workshop with branch pipes, a three-stage actions pipeline and a pages board on a workbench, labelled CRAFT GITHUB" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-55-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-57-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-7-0ea5e9?style=for-the-badge)](#contents)
 [![Combined stars](https://img.shields.io/badge/combined_stars-962.5k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-GitHub?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-GitHub/stargazers)
@@ -14,7 +14,7 @@
 
 </div>
 
-Open-source tools can now cover a large part of a GitHub workflow: the official gh CLI and its extensions, GitHub Actions and runners, Octokit and other client libraries, the official GitHub MCP server, GitHub Copilot's CLI and SDK, community instruction collections, Copilot alternatives, Probot apps, and GitHub Pages and profile tooling. This list is about GitHub and GitHub Copilot, not Microsoft 365 Copilot; Microsoft 365 Copilot tools are listed in Awesome Craft Copilot. Every GitHub entry below was checked on 2026-11-16. Check each project's licence before you use it. Some official Copilot clients are source-available under GitHub's terms or a custom licence rather than an OSI licence, and those cases are flagged in the entry text.
+Open-source tools can now cover a large part of a GitHub workflow: the official gh CLI and its extensions, GitHub Actions and runners, Octokit and other client libraries, the official GitHub MCP server, GitHub Copilot's CLI and SDK, community instruction collections, Copilot alternatives, Probot apps, and GitHub Pages and profile tooling. This list is about GitHub and GitHub Copilot, not Microsoft 365 Copilot; Microsoft 365 Copilot tools are listed in Awesome Craft Copilot. GitHub Spark, the hosted Copilot natural-language micro-app builder, is not open source and was deprecated on 31 August 2026; this list includes the remaining public template and CLI rather than the product itself. Every GitHub entry below was checked on 2026-11-16, and the Spark CLI and Spark Template entries were checked on 2026-11-28. Check each project's licence before you use it. Some official Copilot clients are source-available under GitHub's terms or a custom licence rather than an OSI licence, and those cases are flagged in the entry text.
 
 ## Contents
 
@@ -39,11 +39,11 @@ Open-source tools can now cover a large part of a GitHub workflow: the official 
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">55</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">57</span></h2>listed projects</td>
 <td align="center"><h2><span class="ev-fact">7</span></h2>categories</td>
 <td align="center"><h2><span class="ev-est">962.5k</span></h2>combined GitHub stars</td>
 <td align="center"><h2><span class="ev-est">155.6k</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">33/55</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-est">33/57</span></h2>pushed in the last 30 days</td>
 <td align="center"><h2><span class="ev-fact">15</span></h2>languages</td>
 </tr>
 </table>
@@ -64,8 +64,9 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-16. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-16. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-16. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">962.5k</span>) and combined forks (<span class="ev-est">155.6k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (55 of 55 entries for stars, 55 of 55 for forks).
-- Pushed in the last 30 days (<span class="ev-est">33/55</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-17. The denominator is the number of entries for which a date was counted.
+- Combined stars (<span class="ev-est">962.5k</span>) and combined forks (<span class="ev-est">155.6k</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (57 of 57 entries for stars, 57 of 57 for forks).
+- Pushed in the last 30 days (<span class="ev-est">33/57</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-17. The denominator is the number of entries for which a date was counted.
+- The Spark CLI and Spark Template entries were checked on 2026-11-28, using the same method as the 2026-11-16 snapshot.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -97,7 +98,7 @@ pie showData
     "CLI and extensions" : 91503
     "GitHub Actions" : 151208
     "Client libraries" : 36762
-    "GitHub Copilot and MCP" : 116026
+    "GitHub Copilot and MCP" : 116104
     "Copilot alternatives" : 394712
     "Probot and automation" : 46162
     "Pages, profiles and self-hosted runners" : 126091
@@ -105,7 +106,7 @@ pie showData
 
 ### Licences
 
-![MIT](https://img.shields.io/badge/MIT-41-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-5-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-3-64748b?style=flat-square) ![ISC](https://img.shields.io/badge/ISC-2-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-1-64748b?style=flat-square) ![Unlicense](https://img.shields.io/badge/Unlicense-1-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square) ![LGPL-3.0](https://img.shields.io/badge/LGPL--3.0-1-64748b?style=flat-square)
+![MIT](https://img.shields.io/badge/MIT-43-64748b?style=flat-square) ![Apache-2.0](https://img.shields.io/badge/Apache--2.0-5-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-3-64748b?style=flat-square) ![ISC](https://img.shields.io/badge/ISC-2-64748b?style=flat-square) ![None](https://img.shields.io/badge/None-1-64748b?style=flat-square) ![Unlicense](https://img.shields.io/badge/Unlicense-1-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square) ![LGPL-3.0](https://img.shields.io/badge/LGPL--3.0-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence before you use it with GitHub or GitHub Copilot. Some official Copilot clients use GitHub's terms or a custom CLI licence rather than an OSI licence. Mixed-licence repositories, including those with a separate licence under an ee/ directory, are also flagged in the entry text.
 
@@ -154,7 +155,7 @@ Official Octokit SDKs, the OpenAPI description of GitHub's REST API, and widely 
 
 ## GitHub Copilot and MCP
 
-Official GitHub Copilot CLI, SDK and editor plugins, the official GitHub MCP server, the Awesome Copilot collection of instructions and agents, and an older SDK for Copilot Extensions. Some official clients use a custom licence or GitHub's terms rather than an OSI licence. Microsoft 365 Copilot tools are listed in Awesome Craft Copilot.
+Official GitHub Copilot CLI, SDK and editor plugins, the official GitHub MCP server, the Awesome Copilot collection of instructions and agents, an older SDK for Copilot Extensions, and the remaining public pieces of GitHub Spark. GitHub Spark was a closed hosted product for building micro-apps from natural language; it stopped accepting new users and apps on 4 August 2026 and was retired on 31 August 2026. The Spark SDK is published on npm as @github/spark under the MIT licence, but the package metadata does not link a public source repository, so it is not listed as a separate entry. Some official clients use a custom licence or GitHub's terms rather than an OSI licence. Microsoft 365 Copilot tools are listed in Awesome Craft Copilot.
 
 - [Awesome Copilot](https://github.com/github/awesome-copilot) - Community collection of custom agents, instructions, skills, hooks, workflows and plugins for GitHub Copilot, with a searchable website and a machine-readable listing for agents. ![Stars](https://img.shields.io/github/stars/github/awesome-copilot?style=flat-square&label=%E2%AD%90)
 - [Copilot CLI](https://github.com/github/copilot-cli) - Official CLI that brings GitHub Copilot coding agent to the terminal, so you can build, debug and understand code through natural language conversations. GitHub reports no standard SPDX licence; the tree includes a custom GitHub Copilot CLI licence rather than an OSI licence. ![Stars](https://img.shields.io/github/stars/github/copilot-cli?style=flat-square&label=%E2%AD%90)
@@ -163,6 +164,8 @@ Official GitHub Copilot CLI, SDK and editor plugins, the official GitHub MCP ser
 - [Copilot.vim](https://github.com/github/copilot.vim) - Vim and Neovim plugin for GitHub Copilot. The project is source-available; GitHub reports no standard SPDX licence and the licence file points to GitHub's terms of service and reserves all rights. ![Stars](https://img.shields.io/github/stars/github/copilot.vim?style=flat-square&label=%E2%AD%90)
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official Model Context Protocol server that connects AI tools to GitHub, so an agent can read repositories, manage issues and pull requests, analyse code and automate workflows. ![Stars](https://img.shields.io/github/stars/github/github-mcp-server?style=flat-square&label=%E2%AD%90)
 - [Preview SDK for Copilot Extensions](https://github.com/copilot-extensions/preview-sdk.js) - JavaScript SDK for building a GitHub Copilot Extension as an agent, handling request verification, response formatting and API interactions. The README describes the API as alpha software under semantic versioning. This snapshot last saw a push on 2025-02-27. ![Stars](https://img.shields.io/github/stars/copilot-extensions/preview-sdk.js?style=flat-square&label=%E2%AD%90)
+- [Spark CLI](https://github.com/github/gh-runtime-cli) - GitHub CLI extension that allows you to deploy to the GitHub runtime. GitHub Spark, the hosted product this extension deployed to, was deprecated on 31 August 2026. This snapshot last saw a push on 2026-04-08. ![Stars](https://img.shields.io/github/stars/github/gh-runtime-cli?style=flat-square&label=%E2%AD%90)
+- [Spark Template](https://github.com/github/spark-template) - Starter template for Spark development, described as a blank canvas with a minimal setup for building and testing Spark applications. The README says GitHub Spark was deprecated on 31 August 2026. The repository is archived. This snapshot last saw a push on 2026-09-17. ![Stars](https://img.shields.io/github/stars/github/spark-template?style=flat-square&label=%E2%AD%90)
 
 ## Copilot alternatives
 
